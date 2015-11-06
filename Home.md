@@ -8,8 +8,8 @@ libAFIS is intended to have two parts, an Extractor and a Matcher.  The Extracto
 
 1. [[Segmentation|Segmentation]]
 - [[Orientation map|Orientation map]]
-- Enhancement
-- Binarisation
-- Ridge thinning
-- Minutiae detection
-- Minutiae filtering
+- [[Enhancement|Enhancement]]
+- [[Binarisation|Binarisation]]
+- [[Ridge thinning|Ridge thinning]]
+- [[Minutiae detection|Minutiae detection]]
+- [[Minutiae filtering|Minutiae filtering]]
