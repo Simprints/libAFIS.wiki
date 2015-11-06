@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/SimPrints/libAFIS/master/logo/libAFIS.jpg" width="463" height="115" />
+<img src="https://raw.githubusercontent.com/SimPrints/libAFIS/master/logo/libAFIS.jpg" width="231" height="56" />
