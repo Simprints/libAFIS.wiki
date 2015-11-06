@@ -7,7 +7,7 @@
 libAFIS is intended to have two parts, an Extractor and a Matcher.  The Extractor is by far the more complex of the two.  It's purpose is to transform an image of a fingerprint into an ISO standard fingerprint template.  It does this in a number of steps:
 
 1. [[Segmentation|Segmentation]]
-- Orientation map
+- [[Orientation map|Orientation map]]
 - Enhancement
 - Binarisation
 - Ridge ending
