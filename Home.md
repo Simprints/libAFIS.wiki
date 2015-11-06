@@ -13,3 +13,5 @@ libAFIS has two parts, an Extractor and a Matcher.  The Extractor is by far the 
 - [[Ridge thinning|Ridge thinning]]
 - [[Minutiae detection|Minutiae detection]]
 - [[Minutiae filtering|Minutiae filtering]]
+
+1. [[Matching|Matching]]
