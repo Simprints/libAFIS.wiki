@@ -14,4 +14,4 @@ libAFIS has two parts, an Extractor and a Matcher.  The Extractor is by far the 
 - [[Minutiae detection|Minutiae detection]]
 - [[Minutiae filtering|Minutiae filtering]]
 
-1. [[Matching|Matching]]
+[[Matching|Matching]]
