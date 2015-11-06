@@ -10,6 +10,6 @@ libAFIS is intended to have two parts, an Extractor and a Matcher.  The Extracto
 - [[Orientation map|Orientation map]]
 - Enhancement
 - Binarisation
-- Ridge ending
+- Ridge thinning
 - Minutiae detection
-- Minutia Filtering
+- Minutiae filtering
